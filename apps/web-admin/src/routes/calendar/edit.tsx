@@ -1,4 +1,4 @@
-import { Navigate, useParams } from 'react-router-dom';
+import { Navigate, useParams } from 'react-router';
 
 /** Old URL — events open in the Calendar page's editor modal. */
 const CalendarEdit = () => {

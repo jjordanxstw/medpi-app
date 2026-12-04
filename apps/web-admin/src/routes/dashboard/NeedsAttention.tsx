@@ -4,7 +4,7 @@
  * wrong, names the first few cases, and links to where it gets fixed.
  */
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 import dayjs from 'dayjs';
 import { CalendarX, CheckCircle2, Copy, EyeOff, FileX, FolderOpen, Layers, Newspaper, UserRound, Video } from 'lucide-react';
 import { Skeleton } from '@/components/ui/skeleton';

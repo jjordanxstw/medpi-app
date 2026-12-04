@@ -4,7 +4,7 @@
  * the URL (?admin=, ?action=, ?area=, ?range=, ?page=, ?id=).
  */
 import { useMemo, useState } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { useSearchParams } from 'react-router';
 import { useList } from '@refinedev/core';
 import dayjs from 'dayjs';
 import { CalendarRange, History, X } from 'lucide-react';

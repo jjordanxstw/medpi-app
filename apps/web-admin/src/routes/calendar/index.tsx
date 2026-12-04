@@ -5,7 +5,7 @@
  * or ?new=1), so /calendar/create and /calendar/edit/:id redirect here.
  */
 import { useMemo } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { useSearchParams } from 'react-router';
 import { useList } from '@refinedev/core';
 import dayjs from 'dayjs';
 import { CalendarDays, ChevronLeft, ChevronRight, Plus } from 'lucide-react';

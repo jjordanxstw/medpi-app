@@ -1,4 +1,4 @@
-import { Navigate, useParams } from 'react-router-dom';
+import { Navigate, useParams } from 'react-router';
 
 /** Old URL — members open in the side panel. */
 const TeamMembersEdit = () => {

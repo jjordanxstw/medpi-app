@@ -1,4 +1,4 @@
-import { Navigate } from 'react-router-dom';
+import { Navigate } from 'react-router';
 
 /** Old URL — members are added in the side panel. */
 const TeamMembersCreate = () => <Navigate to="/team-members?new=1" replace />;

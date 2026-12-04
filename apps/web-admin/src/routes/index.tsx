@@ -6,7 +6,7 @@
  */
 
 import { lazy, Suspense } from 'react';
-import { createBrowserRouter, Navigate, Outlet } from 'react-router-dom';
+import { createBrowserRouter, Navigate, Outlet } from 'react-router';
 import { Authenticated } from '@refinedev/core';
 import { AdminShell } from '@/components/layout/AdminShell';
 

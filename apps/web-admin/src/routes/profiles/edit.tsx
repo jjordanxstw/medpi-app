@@ -2,7 +2,7 @@
  * Profiles Edit Page
  */
 import { useEffect, useRef } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { Link, useParams } from 'react-router';
 import { useForm as useRefineForm } from '@refinedev/core';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';

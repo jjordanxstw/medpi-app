@@ -12,7 +12,7 @@
  */
 import type * as React from 'react';
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Link, useBlocker, useNavigate, useSearchParams } from 'react-router-dom';
+import { Link, useBlocker, useNavigate, useSearchParams } from 'react-router';
 import { useApiUrl, useDataProvider, useDelete, useInvalidate } from '@refinedev/core';
 import { FormProvider, useForm, useFieldArray, useWatch, type Control } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';

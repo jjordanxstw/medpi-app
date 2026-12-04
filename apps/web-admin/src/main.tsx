@@ -9,9 +9,9 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import { StrictMode } from 'react';
-import { RouterProvider } from 'react-router-dom';
+import { RouterProvider } from 'react-router/dom';
 import { Refine } from '@refinedev/core';
-import routerBindings from '@refinedev/react-router-v6';
+import routerBindings from '@refinedev/react-router';
 import { Toaster } from 'sonner';
 
 // Two-font system: Onest (variable) for Latin, IBM Plex Sans Thai Looped for Thai.
