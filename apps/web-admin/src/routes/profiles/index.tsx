@@ -6,7 +6,7 @@
  */
 import type * as React from 'react';
 import { useMemo, useState } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router';
 import { useApiUrl, useCustom, useList, useOne } from '@refinedev/core';
 import { Pencil, Search, Users, X } from 'lucide-react';
 import { UserRole } from '@medical-portal/shared';

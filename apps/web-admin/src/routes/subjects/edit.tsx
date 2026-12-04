@@ -1,4 +1,4 @@
-import { useParams } from 'react-router-dom';
+import { useParams } from 'react-router';
 import { SubjectTreeForm } from './subject-tree-form';
 
 const SubjectsEdit = () => {

@@ -1,4 +1,4 @@
-import { Navigate, useParams } from 'react-router-dom';
+import { Navigate, useParams } from 'react-router';
 
 /** Old detail URL — the student now opens in the Students side panel. */
 const ProfilesShow = () => {

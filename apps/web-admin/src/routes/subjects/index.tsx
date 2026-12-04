@@ -5,7 +5,7 @@
  * paged on the client (a faculty has tens of subjects, not thousands).
  */
 import { useMemo, useState } from 'react';
-import { useNavigate, useSearchParams } from 'react-router-dom';
+import { useNavigate, useSearchParams } from 'react-router';
 import { AlertCircle, CheckCircle2, CircleMinus, Layers, ListVideo, Plus, Search } from 'lucide-react';
 import { PageHeader } from '@/components/ui/page-header';
 import { Button } from '@/components/ui/button';

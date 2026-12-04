@@ -4,7 +4,7 @@
 
 import { useState, useEffect, type FormEvent } from 'react';
 import { useLogin, useIsAuthenticated } from '@refinedev/core';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 import { AlertCircle, AlertTriangle, Cross, Eye, EyeOff } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';

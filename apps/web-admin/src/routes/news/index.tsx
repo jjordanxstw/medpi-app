@@ -3,7 +3,7 @@
  * and status; the featured one leads the student Today page.
  */
 import { useMemo, useState } from 'react';
-import { Link, useNavigate, useSearchParams } from 'react-router-dom';
+import { Link, useNavigate, useSearchParams } from 'react-router';
 import { useDelete, useList } from '@refinedev/core';
 import { Ellipsis, ImageIcon, Newspaper, Plus, Search, Star, Trash2 } from 'lucide-react';
 import dayjs from 'dayjs';

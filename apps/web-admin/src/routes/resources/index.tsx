@@ -6,7 +6,7 @@
  * dashboard can deep-link to "Duplicates only".
  */
 import { useMemo, useState } from 'react';
-import { useNavigate, useSearchParams } from 'react-router-dom';
+import { useNavigate, useSearchParams } from 'react-router';
 import { useList } from '@refinedev/core';
 import { AlertTriangle, Files, Search } from 'lucide-react';
 import { ResourceType } from '@medical-portal/shared';

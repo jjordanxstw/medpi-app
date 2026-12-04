@@ -5,7 +5,7 @@
  */
 import type * as React from 'react';
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router';
 import { useApiUrl, useDelete, useForm as useRefineForm } from '@refinedev/core';
 import { useForm, useFieldArray, useWatch, type Control } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';

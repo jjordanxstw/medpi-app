@@ -4,7 +4,7 @@
  * ?new=1 / ?edit=id open the panel, so the old create/edit URLs redirect here.
  */
 import { useEffect, useRef } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { useSearchParams } from 'react-router';
 import { useDelete, useForm as useRefineForm, useList } from '@refinedev/core';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';

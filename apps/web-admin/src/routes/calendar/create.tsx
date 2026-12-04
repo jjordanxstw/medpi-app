@@ -1,4 +1,4 @@
-import { Navigate } from 'react-router-dom';
+import { Navigate } from 'react-router';
 
 /** Old URL — new events open in the Calendar page's editor modal. */
 const CalendarCreate = () => <Navigate to="/calendar?new=1" replace />;
